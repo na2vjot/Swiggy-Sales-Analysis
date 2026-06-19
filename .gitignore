@@ -1,0 +1,10 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temp Excel files
+~$*.xlsx
+~$*.xls
+
+# Windows
+desktop.ini
