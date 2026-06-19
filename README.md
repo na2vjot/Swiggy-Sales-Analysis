@@ -55,6 +55,11 @@ The raw dataset contains **197,430 food orders** placed across India, with the f
 | **Total Rating Count** | 5,591,574 |
 
 ---
+## 📸 Dashboard Preview
+
+![Swiggy Sales Analysis](dashboard/swiggy%20dashboard.png)
+
+---
 
 ## 📊 Analysis Breakdown
 
